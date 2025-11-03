@@ -1,0 +1,8 @@
+{
+  "Java": [
+    { "title": "Generics Overview", "path": "pages/java/generics.html" }
+  ],
+  "Python": [
+    { "title": "Iterators", "path": "pages/python/iterators.html" }
+  ]
+}

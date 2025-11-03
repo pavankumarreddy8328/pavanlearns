@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Python — Iterators | PavanLearns</title>
+  <link rel="stylesheet" href="../../assets/css/style.css" />
+</head>
+<body>
+  <div id="site-header"></div>
+  <div id="layout">
+    <aside id="sidebar" aria-label="Topics"></aside>
+    <main id="content" role="main">
+      <article class="page">
+        <h1>Iterators</h1>
+        <p>An iterator in Python is an object representing a stream of data; it returns data one element at a time when you call <code>next()</code>.</p>
+
+        <h2 id="iterator-protocol">Iterator protocol</h2>
+        <p>An object is an iterator if it implements <code>__iter__()</code> returning itself, and <code>__next__()</code> that returns the next value or raises <code>StopIteration</code>.</p>
+
+        <h2 id="example">Example</h2>
+        <pre><code class="language-python">class CountDown:
+    def __init__(self, start):
+        self.current = start
+    def __iter__(self):
+        return self
+    def __next__(self):
+        if self.current <= 0:
+            raise StopIteration
+        self.current -= 1
+        return self.current + 1
+
+for n in CountDown(3):
+    print(n)
+</code></pre>
+      </article>
+    </main>
+  </div>
+  <div id="site-footer"></div>
+
+  <script>window.__BASE_PATH = '../../';</script>
+  <script defer src="../../assets/js/main.js"></script>
+</body>
+</html>

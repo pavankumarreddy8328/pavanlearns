@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Java — Generics Overview | PavanLearns</title>
+  <link rel="stylesheet" href="../../assets/css/style.css" />
+</head>
+<body>
+  <div id="site-header"></div>
+  <div id="layout">
+    <aside id="sidebar" aria-label="Topics"></aside>
+    <main id="content" role="main">
+      <article class="page">
+        <h1>Generics Overview</h1>
+        <p>Generics enable types (classes and interfaces) to be parameters when defining classes, interfaces, and methods. This provides stronger type checks at compile time and eliminates many casts.</p>
+
+        <h2 id="why-generics">Why generics?</h2>
+        <ul>
+          <li>Stronger type safety</li>
+          <li>Eliminate casts</li>
+          <li>Enable generic algorithms</li>
+        </ul>
+
+        <h2 id="type-parameters">Type parameters</h2>
+        <p>Common conventions: T (Type), E (Element), K (Key), V (Value), R (Result).</p>
+
+        <h2 id="examples">Examples</h2>
+        <pre><code class="language-java">List<String> names = new ArrayList<>();
+names.add("Pavan"); // type-safe
+String first = names.get(0); // no cast needed
+</code></pre>
+
+        <p>See also: Oracle’s tutorial on <a href="https://docs.oracle.com/javase/tutorial/java/generics/index.html" target="_blank" rel="noopener">Java Generics</a>.</p>
+      </article>
+    </main>
+  </div>
+  <div id="site-footer"></div>
+
+  <script>window.__BASE_PATH = '../../';</script>
+  <script defer src="../../assets/js/main.js"></script>
+</body>
+</html>
